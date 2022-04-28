@@ -7,3 +7,11 @@ The specific drone used for this project was a DIY DJI F450 quadcopter kit becau
 
 ## Drone Bill of Materials
 
+
+## Phone Bill of Materials
+
+
+## Images of Components
+
+
+## Additional Drone Information and Resources 
