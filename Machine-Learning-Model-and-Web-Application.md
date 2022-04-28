@@ -92,23 +92,20 @@ urllib3==1.26.8
 Werkzeug==2.0.3
 
 ### Installation and Operation
-Step 1 – Installation
+Installation
+
+***
+
 All required files are included under the Network_test_web_app folder in our GitHub repository. Once you have access to the repository, you should initiate a virtual environment and install all required packages and libraries. Below is a sample code of initiating a virtual environment and installing using Python Pip. 
 
 After the installation, you can run the application on the local server with a command “python3 app/app.py”. 
+<img width="600" alt="스크린샷 2022-04-28 오후 6 38 48" src="https://user-images.githubusercontent.com/64186183/165859163-830bbe19-a566-4db5-94cc-68accc3cd472.png">
 
 
+Operation
 
+***
 
-
-
-
-
-
-
-
-
-Step 2 – Operation
 Initial page of the web application is simple. A user can remotely operate a 5G network connectivity test installed on a phone by either clicking the start button or stop button. Once the test begins, the latest measurement result is displayed on the page. The first data is the one from the last test run and following data are ones from current test run. 
 
 
