@@ -90,3 +90,38 @@ threadpoolctl==3.1.0
 uritemplate==4.1.1
 urllib3==1.26.8
 Werkzeug==2.0.3
+
+### Installation and Operation
+Step 1 – Installation
+All required files are included under the Network_test_web_app folder in our GitHub repository. Once you have access to the repository, you should initiate a virtual environment and install all required packages and libraries. Below is a sample code of initiating a virtual environment and installing using Python Pip. 
+
+After the installation, you can run the application on the local server with a command “python3 app/app.py”. 
+
+
+
+
+
+
+
+
+
+
+
+
+Step 2 – Operation
+Initial page of the web application is simple. A user can remotely operate a 5G network connectivity test installed on a phone by either clicking the start button or stop button. Once the test begins, the latest measurement result is displayed on the page. The first data is the one from the last test run and following data are ones from current test run. 
+
+
+
+
+
+
+
+
+
+
+
+
+Clicking the “visualize a prediction” button will navigate to the next page. On the page, a user can easily interact with the machine learning model, either can train or predict. On the initial page load, the model will be automatically built based on the latest loaded dataset from the database. A user can train the model with the current dataset on the database by clicking the “Train the model” button and also can see the history of location of data collection by clicking the “View collection history” button. On the right-hand side, a user can see predictions based on longitude, latitude, and altitude. By typing address on the form or clicking location on the map will automatically fill longitude and latitude information on the form and a user only needs to enter the value of altitude on the form. Once longitude, latitude, and altitude information are correctly entered in the form, a prediction will be displayed when the “predict” button is clicked. If not, then an error message will be displayed.
+
+
