@@ -33,7 +33,8 @@ It was able to visualize the linear regression accuracy by comparing those two.
 Our web application was built in Flask version 2.0.2, in python, javascript, html, and css. Objective of the web application is to allow a user to easily interact with data collecting mobile application and the machine learning model. First, a user can remotely operate, either start or stop a collection, the data collecting mobile application by updating a certain field data in cloud database, Firebase Firestore. Once the mobile application starts its data collection, then the latest measurement by the app gets displayed on the web application which enables a user to see the status. Our web application also provides an interface to train or predict over the machine learning model. When a server is initiated, the app automatically fetch the latest trained model and displays its accuracy. If there's any updates on the database, a user can train the model with the new dataset by clicking a button with a label of "Train with a new dataset". For a prediction, we have implemented Google Map so that a user can easily select a location for prediction, by just clicking a certain location on the map or by entering an address of a certain location, and the app translates the location into longitude and latitude. Once a user fill all required fields, including a location and an altitude, then a user can retrieve predicted upload speed and download speed based on the inputs.
 
 ### Flow chart
-<img width="807" alt="스크린샷 2022-04-28 오후 6 30 21" src="https://user-images.githubusercontent.com/64186183/165858443-41fcf955-63f8-4d83-a4f8-92e970d92c80.png">
+<img width="835" alt="스크린샷 2022-04-28 오후 6 42 14" src="https://user-images.githubusercontent.com/64186183/165859508-2d1ab7ea-cb0a-4c1b-88ef-91aec10e46e7.png">
+
 
 ### Required packages and its versions
 CacheControl==0.12.10
