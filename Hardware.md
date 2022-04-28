@@ -7,9 +7,25 @@ The specific drone used for this project was a DIY DJI F450 quadcopter kit becau
 
 ## Drone Bill of Materials
 
+|Item|Quantity|Notes|
+|--------|----|----------|
+|DJI F450 drone body|1|includes 4 arms, 2 plates, and 4 landing gear legs|
+|Propellers|4|GemFan 1045, 2 CW and 2 CCW propellers|
+|Motors|4|HobbyPower 2212 920kV brushless DC|
+|Electronic Speed Controllers (ESCs)|4|Simonk 30A ESCs|
+|Flight Controller|1|Pixhawk 2.4.8|
+|GPS Module|1|NEO-M8N GPS|
+|RC Transmitter|1|RadioLink AT10ii|
+|RC Receiver|1|RadioLink R12DS|
+|LiPo Battery|1|Venom 5000mAh, 3s LiPo|
+|Phone Mount|1|Mpow CA032E car phone holder|
+|Pouch|1|WYNEX Utility Pouch (held the drone battery)|
 
 ## Phone Bill of Materials
-
+|Item|Quantity|Notes|
+|--------|----|----------|
+|5G Android Phone|1|Samsung Galaxy A32 5G|
+|5G SIM card|1|AT&T, unlimited, not throttled, provided by project sponsor|
 
 ## Images of Components
 
