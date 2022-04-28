@@ -1,1 +1,1 @@
-This wiki page acts as the README for this project's machine learning model and web application.
+# This wiki page acts as the README for this project's machine learning model and web application.
