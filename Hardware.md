@@ -14,4 +14,23 @@ The specific drone used for this project was a DIY DJI F450 quadcopter kit becau
 ## Images of Components
 
 
-## Additional Drone Information and Resources 
+## Additional Drone Information and Resources
+
+Even if the drone itself was not a project deliverable, there was a lot of additional overhead to operating the drone to enable aerial data collection. For anyone looking to undertake or expand on this sort of project, linked below are various online resources. Included is information for open source, DIY drones similar to what was used in this project along with the manufacturer’s manual for the specific drone model used in this project. Additionally, there are many Youtube videos and online forums that one can go to for help with constructing and operating a drone.
+
+General information on DIY drones:
+https://docs.px4.io/v1.9.0/en/
+https://ardupilot.org/copter/docs/build-your-own-multicopter.html
+https://docs.px4.io/v1.11/en/frames_multicopter/dji_f450_cuav_5plus.html 
+
+DJI user manual for F450 drone (has additional technical specifications for the F450 drone model):
+https://dl.djicdn.com/downloads/flamewheel/en/F450_User_Manual_v2.2_en.pdf 
+
+
+Lastly, legally operating a drone in the US requires you to adhere to the numerous regulations set by the Federal Aviation Administration (FAA). Important parts to consider are registering your drone, taking an online certification test, and applying for airspace allocation via the B4UFLY and Aloft mobile apps if necessary in your location. Furthermore, one must be aware of any local regulations and guidelines for drone flights. Linked below is the FAA website with all of the necessary information and the website for drone registration.
+
+FAA regulations and general information:
+https://www.faa.gov/uas/getting_started/ 
+
+Drone registration:
+https://faadronezone.faa.gov/#/  
