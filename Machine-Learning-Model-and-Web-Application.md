@@ -98,6 +98,7 @@ Installation
 
 All required files are included under the Network_test_web_app folder in our GitHub repository. Once you have access to the repository, you should initiate a virtual environment and install all required packages and libraries. Below is a sample code of initiating a virtual environment and installing using Python Pip. 
 
+
 After the installation, you can run the application on the local server with a command “python3 app/app.py”. 
 <img width="600" alt="스크린샷 2022-04-28 오후 6 38 48" src="https://user-images.githubusercontent.com/64186183/165859163-830bbe19-a566-4db5-94cc-68accc3cd472.png">
 
@@ -109,16 +110,11 @@ Operation
 Initial page of the web application is simple. A user can remotely operate a 5G network connectivity test installed on a phone by either clicking the start button or stop button. Once the test begins, the latest measurement result is displayed on the page. The first data is the one from the last test run and following data are ones from current test run. 
 
 
-
-
-
-
-
-
-
-
+<img width="512" alt="스크린샷 2022-04-28 오후 6 39 37" src="https://user-images.githubusercontent.com/64186183/165859223-d84d81df-9dd2-4fc5-8b44-56d0394c57bf.png">
 
 
 Clicking the “visualize a prediction” button will navigate to the next page. On the page, a user can easily interact with the machine learning model, either can train or predict. On the initial page load, the model will be automatically built based on the latest loaded dataset from the database. A user can train the model with the current dataset on the database by clicking the “Train the model” button and also can see the history of location of data collection by clicking the “View collection history” button. On the right-hand side, a user can see predictions based on longitude, latitude, and altitude. By typing address on the form or clicking location on the map will automatically fill longitude and latitude information on the form and a user only needs to enter the value of altitude on the form. Once longitude, latitude, and altitude information are correctly entered in the form, a prediction will be displayed when the “predict” button is clicked. If not, then an error message will be displayed.
 
+
+<img width="601" alt="스크린샷 2022-04-28 오후 6 39 59" src="https://user-images.githubusercontent.com/64186183/165859256-6d417705-b078-4e67-b963-e8f23f131baa.png">
 
