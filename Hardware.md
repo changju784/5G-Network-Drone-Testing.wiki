@@ -28,7 +28,7 @@ The specific drone used for this project was a DIY DJI F450 quadcopter kit becau
 |5G SIM card|1|AT&T, unlimited, not throttled, provided by project sponsor|
 
 ## Images of Components
-![Image](drone_schematic.png)
+![Image](/assets/hardware_images/drone_schematic.png)
 ![Image](drone.png)
 ![Image](battery_pouch.png)
 ![Image](GPSmodule_mount.png)
