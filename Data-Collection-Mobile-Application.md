@@ -15,6 +15,13 @@ To install the application, follow these steps:
 5. To use the application, click the run test button, which will initiate the loop.
 6. If the user wishes to use their own firebase firestore database, follow the instructions from Google Firebase to install firebase on an Android application, replacing your firebase API credentials everywhere needed in the application.
 
+## Future Work
+Future work on this application should focus on the following topics: 
+- Only taking readings on 5G networks
+- Measuring and documenting the distance of the device from the 5G cell tower from which it is receiving signal (not necessarily the closest).
+- Replacing firebase firestore, a non-relational database, with an easier to use relational database
+- Incorporating barometric pressure into altitude readings to increase accuracy
+
 
 
 
